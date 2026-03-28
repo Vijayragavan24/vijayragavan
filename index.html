@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Meta Tags for Character Encoding & Viewport -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="PMR India - The world's first Hip-Hop NGO blending art, psychology, and activism to empower youth against addiction and hopelessness. Creative labs, mental health awareness, youth leadership training." />
+  <meta name="keywords" content="hip-hop NGO, youth empowerment, psychology, activism, India, music therapy, social change, Jammu" />
+  <meta name="author" content="PMR India - Peace Musick Records" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#050505" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://pmrindia.org/" />
+  
+  <!-- Open Graph Tags for Social Sharing -->
+  <meta property="og:type" content="organization" />
+  <meta property="og:site_name" content="PMR India" />
+  <meta property="og:title" content="PMR India - Hip-Hop NGO for Social Change" />
+  <meta property="og:description" content="The world's first Hip-Hop NGO empowering youth through creative expression, psychology, and activism." />
+  <meta property="og:image" content="https://pmrindia.org/assets/og-image.jpg" />
+  <meta property="og:url" content="https://pmrindia.org/" />
+  
+  <!-- Twitter Card Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@pmrindia" />
+  <meta name="twitter:title" content="PMR India - Hip-Hop NGO for Social Change" />
+  <meta name="twitter:description" content="The world's first Hip-Hop NGO empowering youth through creative expression, psychology, and activism." />
+  <meta name="twitter:image" content="https://pmrindia.org/assets/twitter-image.jpg" />
+  
+  <!-- Structured Data (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PMR India - Peace Musick Records",
+    "url": "https://pmrindia.org/",
+    "description": "The world's first Hip-Hop NGO empowering youth through creative expression, psychology, and activism.",
+    "logo": "https://pmrindia.org/logo.png",
+    "sameAs": [
+      "https://www.instagram.com/pmrindia",
+      "https://www.youtube.com/@pmrindia",
+      "https://www.facebook.com/pmrindia"
+    ],
+    "contact": {
+      "@type": "ContactPoint",
+      "contactType": "Customer Service",
+      "email": "contact@pmrindia.org"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "IN",
+      "addressLocality": "Jammu",
+      "addressRegion": "JK"
+    }
+  }
+  </script>
+  
+  <title>PMR India - Hip-Hop NGO for Youth Empowerment & Social Change</title>
+
+  <!-- Preconnect & DNS Prefetch for Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="dns-prefetch" href="https://www.youtube.com" />
+  <link rel="dns-prefetch" href="https://api.qrserver.com" />
+
+  <!-- Critical Fonts with font-display optimization -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700&family=Inter:wght@300;400;600&display=swap" as="style" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  </noscript>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVJkEhZV1R1+m+FbRP5pdEoQi6AGiGAM/K800RD5v5dIH4PJfcRVHJf3UNRKqV5+ozlnl28e2eA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Slideshow styles for Kuch Kar India panel -->
+  <style>
+  .kk-slideshow {
+  position: relative;
+  width: 100%;
+  max-width: 240px;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.kk-slideshow img {
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;               /* preserve full original image content */
+  object-position: center center;   /* keep image centered in container */
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  transform: none;
+  z-index: 1;
+}
+
+.kk-slideshow img.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+.kk-slideshow {
+  position: relative;
+  width: 100%;
+  max-width: 240px;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f2f2f2;
+}
+
+}
+</style>
+
+  <!-- YouTube iFrame API -->
+  <script src="https://www.youtube.com/iframe_api" defer></script>
+</head>
+<body>
+  <!-- Skip to Main Content Link (Accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- IMPROVED NAVIGATION -->
+  <header class="nav" role="banner" aria-label="Main navigation">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo" aria-label="PMR India logo">
+          <img src="logo.png" alt="Peace Musick Records - PMR India" width="87" height="64" loading="lazy" decoding="async" />
+        </div>
+       
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <div class="desktop-nav">
+    <ul class="nav-links">
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="programs.html#detailed-programs">Campaigns</a></li>
+      <li><a href="bookus.html" target="_blank">Book Us For</a></li>
+      <li><a href="#kuchkar">Kuch Kar India</a></li>
+      <li><a href="#pmrmusic">Music</a></li>
+      <li><a href="#join">Contact</a></li>
+    </ul>    
+        <div class="nav-cta">
+          <button class="nav-btn nav-btn-primary" data-target="join">Donate Now</button>
+          <button class="nav-btn nav-btn-secondary" data-target="join">Join Us</button>
+          <button class="nav-btn nav-btn-outline" data-target="kuchkar">Stand With Us</button>
+        </div>
+      </div>
+      
+      <!-- Mobile Toggle -->
+      <button class="mobile-toggle" id="mobileToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+      <ul class="mobile-nav-links">
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="programs.html#detailed-programs">Campaigns</a></li>
+        <li><a href="bookus.html" target="_blank">Book Us For</a></li>
+        <li><a href="#kuchkar">Kuch Kar India</a></li>
+        <li><a href="#pmrmusic">Music</a></li>
+        <li><a href="#join">Contact</a></li>        <li><a href="#join">Join Us</a></li>      </ul>
+      <div class="mobile-nav-cta">
+        <button class="btn btn-primary" data-target="join" style="width:100%">Donate Now</button>
+        <button class="btn btn-ghost" data-target="kuchkar" style="width:100%">Join Campaign</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- COMING SOON -->
+  <section class="coming-soon">
+    <div class="coming-soon-inner">
+      <div class="coming-soon-label">
+        <i class="fas fa-sparkles"></i>
+        Coming Soon
+      </div>
+      <h2 class="coming-soon-title">Big Announcements Incoming</h2>
+      <p class="coming-soon-description">
+        We're working on something special. Stay tuned for exciting new programs, initiatives, and collaborations coming your way soon.
+      </p>
+    </div>
+  </section>
+
+  <!-- HERO -->
+  <main id="main-content" class="hero fade-in">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <div class="eyebrow">
+          <span class="eyebrow-icon">★</span>
+          Creative Change Through Hip-Hop
+        </div>
+        
+        <h1 class="big-title">
+          <span class="line-white">HIP-HOP FOR</span>
+          <span class="line-yellow">SOCIAL CHANGE</span>
+        </h1>
+        
+        <p class="hero-subtitle">
+          PMR India is the world's first Hip-Hop NGO blending art, psychology, and activism to empower youth against addiction, discrimination, and hopelessness.
+        </p>
+        
+        <div class="hero-features">
+          <div class="feature-item">
+            <span class="feature-icon">🎤</span>
+            <span>Creative Expression Labs</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🧠</span>
+            <span>Mental Health & Awareness</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">✊</span>
+            <span>Youth Leadership Training</span>
+          </div>
+        </div>
+        
+        <div class="cta-row">
+          <a href="programs.html#detailed-programs" class="btn btn-primary btn-lg">
+            <span>Explore the Program</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <button class="btn btn-secondary" data-target="pmrmusic">
+            <i class="fas fa-play"></i>
+            <span>Discover Our Music</span>
+          </button>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">₹1Cr+</div>
+            <div class="stat-label">Collective Value</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Youth Impacted</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">Est. 2025</div>
+            <div class="stat-label">Jammu, India</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" aria-label="PMR India creative workshop poster">
+        <video autoplay loop muted src="jaago jammu.mp4" alt="PMR India youth workshop - Durga Nagri creative expression lab" width="600" height="420" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </main>
+  </main>
+
+  <!-- OUR CORE PROGRAMS SECTION -->
+  <section class="sec fade-in" id="program" aria-label="Our programs and offerings">
+    <div class="inner">
+      <div class="sec-eyebrow">OUR PROGRAMS</div>
+      <h2 class="sec-title accordion-toggle" id="programs-toggle" aria-expanded="false" aria-controls="programs-cards">
+        <span class="toggle-text">Our Programs</span>
+        <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+      </h2>
+      <p class="sec-text">
+        PMR India and HipHop NGO Federation offer comprehensive youth empowerment programs
+        combining hip-hop culture, psychology, and community action to address addiction, mental health, and social issues.
+      </p>
+
+      <div class="cards programs-cards" id="programs-cards">
+        <div class="card">
+          <h4>🧠 Creative Empowerment Labs</h4>
+          <p>Hip-hop, rap, spoken word, beat-making, and storytelling workshops.<br><br>
+          Youth explore identity, voice, resilience, and emotions through creative expression. Our psychology-informed approach uses cyphers, writing circles, and rhythm exercises to help participants communicate safely and process experiences. Creative expression becomes a medium for healing, building confidence, and discovering personal purpose.</p>
+        </div>
+
+        <div class="card">
+          <h4>🧠 Mental Health & Awareness Circles</h4>
+          <p>Peer-led discussions guided by trained professionals and partner psychologists.<br><br>
+          These confidential spaces focus on emotional literacy, stress management, addiction awareness, relationships, anxiety, and real challenges youth face. Participants learn practical coping strategies, reflective communication, and stigma-free dialogue. We maintain ethical boundaries, confidentiality, and professional referral pathways for deeper support when needed.</p>
+        </div>
+
+        <div class="card">
+          <h4>✊ Social Activism & Leadership Training</h4>
+          <p>Workshops on youth rights, social awareness, ethical activism, and community change.<br><br>
+          Young people learn to address inequality, discrimination, and social issues responsibly through art, dialogue, and community action. The program develops critical thinking and empathy while emphasizing solution-driven, compassionate activism over reactive responses.</p>
+        </div>
+
+        <div class="card">
+          <h4>🎥 Digital Media & Content Lab</h4>
+          <p>Media literacy, ethical content creation, and storytelling for social impact.<br><br>
+          Youth learn to create meaningful digital content—documentaries, reels, podcasts, blogs, music videos, and awareness campaigns. Training includes ethics, consent, safeguarding, narrative techniques, and editing basics. We emphasize responsible digital presence and ethical storytelling.</p>
+        </div>
+
+        <div class="card">
+          <h4>🎓 Internships & Youth Fellowships</h4>
+          <p>Real-world learning through hands-on social action projects.<br><br>
+          Students and emerging leaders work directly with our programs in mental health, outreach, documentation, event production, and community organization. Fellows receive mentoring, professional exposure, and opportunities to collaborate with artists, psychologists, and community leaders while developing practical skills and purpose.</p>
+        </div>
+
+        <div class="card">
+          <h4>🎶 Music & Artist Development</h4>
+          <p>Artist mentorship, studio guidance, and performance opportunities.<br><br>
+          We support artists with creative direction, lyrical development, and performance training while promoting collaboration across communities. Partnerships provide access to studios, music video opportunities, performance venues, and professional networks—ensuring growth without exploitation.</p>
+        </div>
+
+        <div class="card">
+          <h4>🏫 School & College Outreach Programs</h4>
+          <p>Workshops on mental health, addiction awareness, identity, relationships, and resilience.<br><br>
+          Sessions blend storytelling, psychology, hip-hop culture, and authentic dialogue—not lectures. Our youth-centered, safeguarding-conscious approach helps schools build healthier communication with students.</p>
+        </div>
+
+        <div class="card">
+          <h4>🤝 Community Support & Outreach</h4>
+          <p>Grassroots engagement rooted in listening and trust-building.<br><br>
+          We work directly in communities to build genuine connections and awareness. Activities include conversations, artistic activations, awareness-raising, resource referrals, and prevention support—always prioritizing dignity and meeting people where they are.</p>
+        </div>
+
+        <div class="card">
+          <h4>🧪 Research, Training & Knowledge Exchange</h4>
+          <p>Documentation, analysis, and professional development for the broader community.<br><br>
+          We document youth experiences, cultural trends, and program outcomes to inform better practices. We share training and knowledge with NGOs, social workers, students, artists, and mental health professionals to strengthen the entire field.</p>
+        </div>
+
+        <div class="card">
+          <h4>🩺 Psychological Support & Consultation Network</h4>
+          <p>Professional mental health resources guided by qualified psychologists.<br><br>
+          This initiative ensures ethical referral pathways, confidential support spaces, awareness sessions, and psychological first-aid training. We promote informed practice and recovery-focused care while ensuring youth and communities have access to qualified mental health support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="sec fade-in" id="whychoose">
+    <div class="inner">
+      <div class="sec-eyebrow">WHY CHOOSE US</div>
+      <h2 class="sec-title">Why PMR India Stands Out</h2>
+      <p class="sec-text">
+        We are not just a studio or an agency. We are a movement using hip-hop, psychology and media to create impact.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h4>Culture + Skill</h4>
+          <p>Deep understanding of hip-hop culture combined with professional engineering and digital marketing skills.</p>
+        </div>
+        <div class="card">
+          <h4>Impact Driven</h4>
+          <p>Every project is designed to add value — to the artist, the audience and the community.</p>
+        </div>
+        <div class="card">
+          <h4>End-to-End Support</h4>
+          <p>From recording and mixing to strategy and SEO, we stay with you through the full campaign.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KUCH KAR INDIA -->
+  <section class="kk" id="kuchkar">
+    <!-- PANEL 1 -->
+    <div class="kk-panel kk-panel-1">
+      <div class="kk-top">
+        <div class="kk-logo-box">
+          <div class="kk-slideshow" id="kkSlideshow">
+            <img src="kuch kar india .png" alt="..." class="slide active" style="object-position: 15% center;" />
+             <img src="kuch-kar-2.png"  class="slide" style="object-position: 10% center;" />
+             <img src="kuch-kar-3.jpeg" class="slide" style="object-position: 25% center;" />
+<!-- etc. -->
+            <img src="kuch-kar-4.jpeg" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-5.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-6.jpeg" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-7.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-8.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-9.jpeg" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-10.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-11.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-12.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-13.jpeg" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-16.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-17.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-18.jpeg" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-19.jpeg" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-20.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-23.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-26.jpeg" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-27.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-28.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-29.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-30.png" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+            <img src="kuch-kar-31.jpeg" alt="Kuch Kar India initiative - Campaign image" width="240" height="200" loading="lazy" decoding="async" class="slide" />
+          </div>
+        </div>
+        <div>
+          <div class="kk-tag">national campaign</div>
+          <h1 class="kk-title">Kuch Kar India – Aay Ho Toh Kuch Kar K Jao</h1>
+          <p class="kk-lead">
+            A nationwide movement united against addiction, providing evidence-based psychological support, leadership training, and personality development. Our comprehensive approach empowers clients and communities on their path to recovery using both proven therapeutic methods and innovative programs.
+Beyond treatment, we're building a network of active social workers—individuals committed to shaping modern India and creating lasting positive change for future generations. Together, we empower youth, foster resilience, and catalyze a movement that transforms lives, communities, and the nation's future.
+          </p>
+          <div class="kk-btn-row">
+            <button class="kk-btn kk-btn-primary" onclick="window.open('kuch-kar-more-info.html', '_blank')">Learn More</button>
+            <button class="kk-btn kk-btn-outline" data-target="join">Join as Artist or Volunteer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PMR MUSIC – YOUTUBE VIDEOS -->
+  <section class="sec fade-in" id="pmrmusic">
+    <div class="inner">
+      <div class="sec-eyebrow">PMR MUSIC</div>
+      <h2 class="sec-title">The soundtrack of the movement</h2>
+      <p class="sec-text">
+        Each track documents a story, a message, a movement. Peace Musick Records releases are featured in workshops, campaigns, and live events—opening conversations and inspiring action where traditional approaches fall short.
+      </p>
+
+      <div class="video-section">
+        <div class="video-carousel-wrapper">
+          <button class="carousel-nav prev" aria-label="Previous videos"><i class="fas fa-chevron-left"></i></button>
+          <div class="video-carousel" id="videoCarousel">
+            <!-- Video 1: K0qWddTGEIM -->
+            <div class="video-card">
+              <div class="video-thumbnail">
+                <img src="thumbail.1.jpeg" alt="Harkat - MC Moni hip-hop track thumbnail" width="400" height="225" loading="lazy" decoding="async" />
+                <button class="video-btn video-btn-outline video-btn-small youtube-btn" onclick="window.open('https://youtu.be/BE6q1bF748I?si=ojrkp1ceSIbwZwsA', '_blank')">
+                  <i class="fab fa-youtube"></i> Watch on YouTube
+                </button>
+              </div>
+            </div>
+
+            <!-- Video 2: HPRJoq2Tw4I -->
+            <div class="video-card">
+              <div class="video-thumbnail">
+                <img src="thumbnail.2.jpeg" alt="MC Moni hip-hop music video thumbnail" width="400" height="225" loading="lazy" decoding="async" />
+                <button class="video-btn video-btn-outline video-btn-small youtube-btn" onclick="window.open('https://youtu.be/HPRJoq2Tw4I?si=R7qNQZliGSNsLmnh', '_blank')">
+                  <i class="fab fa-youtube"></i> Watch on YouTube
+                </button>
+              </div>
+            </div>
+
+            <!-- Video 3: rvdHqWmzltQ -->
+            <div class="video-card">
+              <div class="video-thumbnail">
+                <img src="thumbnail.3.jpeg" alt="Tu Mujhe Janta Na - MC Moni hip-hop track" width="400" height="225" loading="lazy" decoding="async" />
+                <button class="video-btn video-btn-outline video-btn-small youtube-btn" onclick="window.open('https://youtu.be/su7b4MaqBZg?si=RmxnEcn0iHyGiEal', '_blank')">
+                  <i class="fab fa-youtube"></i> Watch on YouTube
+                </button>
+              </div>
+            </div>
+
+            <!-- Video 4 -->
+            <div class="video-card">
+              <div class="video-thumbnail">
+                <img src="thumbnail.4.jpeg" alt="MP3 track thumbnail" width="400" height="225" loading="lazy" decoding="async" />
+                <button class="video-btn video-btn-outline video-btn-small youtube-btn" onclick="window.open('https://youtu.be/NCdw72FBcYM?si=XnPqJw1XdUav7oam', '_blank')">
+                  <i class="fab fa-youtube"></i> Watch on YouTube
+                </button>
+              </div>
+            </div>
+
+            <!-- Video 5 -->
+            <div class="video-card">
+              <div class="video-thumbnail">
+                <img src="thumbnail.5.jpeg" alt="Hip-hop single thumbnail" width="400" height="225" loading="lazy" decoding="async" />
+                <button class="video-btn video-btn-outline video-btn-small youtube-btn" onclick="window.open('https://youtu.be/nZy5pHgr_dE?si=3v7L5K8wAMuXnsGC', '_blank')">
+                  <i class="fab fa-youtube"></i> Watch on YouTube
+                </button>
+              </div>
+            </div>
+
+            <!-- Video 6 -->
+            <div class="video-card">
+              <div class="video-thumbnail">
+                <img src="thumbnail.6.jpeg" alt="Campaign video thumbnail" width="400" height="225" loading="lazy" decoding="async" />
+                <button class="video-btn video-btn-outline video-btn-small youtube-btn" onclick="window.open('https://youtu.be/7ZimrORdPPI?si=3sUGDjQv_JtxI3eH', '_blank')">
+                  <i class="fab fa-youtube"></i> Watch on YouTube
+                </button>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-nav next" aria-label="Next videos"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <p class="caption-small" style="margin-top:16px;">
+          Full catalogue available on YouTube / streaming as <strong>Peace Musick Records</strong>. These songs fuel
+          Jaago Jammu & Kuch Kar India events across the map.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / SUPPORT + QR + MAP -->
+  <section class="sec" id="join">
+    <div class="inner">
+      <div class="sec-eyebrow">CONTACT & SUPPORT</div>
+      <h2 class="sec-title">Reach out · Visit · Support</h2>
+      <p class="sec-text">
+        For bookings, collaborations, workshops or donations, use the form or details below.
+      </p>
+
+      <div class="join-grid">
+        <!-- LEFT: MAP + QR -->
+        <div>
+          <div class="card">
+            <h4>Visit / Location</h4>
+            <p class="caption-small">
+              HipHop NGO Federation · Jammu · Official SBI linked location.
+            </p>
+            
+            <!-- FIXED MAP CONTAINER -->
+            <div class="map-container">
+              <!-- Google Maps Embed - Fixed with correct location -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3372.036225468394!2d76.57615077602325!3d32.28916900907741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391ce38b5d5e2f61%3A0xf7fa5d7a9d1f9f7f!2sJammu%2C%20Jammu%20and%20Kashmir!5e0!3m2!1sen!2sin!4v1698776325187!5m2!1sen!2sin"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="PMR India Location in Jammu"
+              ></iframe>
+              
+              <!-- Overlay to make entire map clickable -->
+              <a href="https://maps.app.goo.gl/fNTSDKNKv9Xn2BQe6?g_st=ac" target="_blank" rel="noopener" class="map-overlay"></a>
+              
+              <!-- Link to open in Google Maps -->
+              <a href="https://maps.app.goo.gl/fNTSDKNKv9Xn2BQe6?g_st=ac" target="_blank" rel="noopener" class="map-link">
+                <i class="fas fa-external-link-alt"></i> Open in Maps
+              </a>
+            </div>
+            
+            <p class="caption-small" style="margin-top:6px;">
+              <a href="https://maps.app.goo.gl/fNTSDKNKv9Xn2BQe6?g_st=ac" target="_blank" rel="noopener">
+                <i class="fas fa-map-marker-alt"></i> Open in Google Maps
+              </a>
+            </p>
+          </div>
+
+          <!-- UPDATED QR CODE SECTION -->
+          <div class="qr-section">
+            <div class="qr-header">
+              <div class="sbi-logo">SBI</div>
+              <div class="qr-header-text">
+                <h3>HIPHOP NGO FEDERATION</h3>
+                <p>SCAN & PAY · OFFICIAL DONATIONS</p>
+              </div>
+            </div>
+            
+            <div class="qr-content">
+              <div class="qr-image-container">
+                <img src="Screenshot 2026-03-18 181204.png" 
+                     alt="UPI payment QR code - Donate via hiphopngofederation@sbi" width="280" height="280" loading="lazy" decoding="async" />
+              </div>
+              
+              <div class="qr-details">
+                <h4>Scan & Support the Movement</h4>
+                <p>Use any UPI app to scan and donate directly to</p>
+                
+                <div class="upi-id" id="upiId">
+                  <strong>UPI ID: hiphopngofederation@sbi</strong>
+                </div>
+                
+                <p>Your donations support hip-hop workshops, anti-drug campaigns, and youth empowerment programs across India.</p>
+                
+                <div class="qr-caption">
+                  <p><strong>12A & 80G Certified</strong> · All donations are tax exempt under Section 80G</p>
+                  <p style="margin-top: 5px; font-size: 11px;">"AAY HO TOH KUCH KAR K JAO"</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: FORM -->
+        <div class="form">
+          <h4 style="font-family:Poppins,sans-serif;font-size:15px;color:var(--yellow);margin:0 0 10px;">
+            Volunteer Signup Form
+          </h4>
+          <p style="margin-bottom:16px; color:#ccc; font-size:14px;">Fill this form if you are interested in volunteering with HipHop NGO Federation (workshops, outreach, events, creative content, or community mentoring).</p>
+          <form id="contactForm" class="volunteer-form">
+            <label for="name">Full Name <span aria-label="required">*</span></label>
+            <input name="name" id="name" type="text" placeholder="John Doe" required>
+
+            <label for="email">Email <span aria-label="required">*</span></label>
+            <input name="email" id="email" type="email" placeholder="example@email.com" required>
+
+            <label for="phone">Phone Number</label>
+            <input name="phone" id="phone" type="tel" placeholder="+91 98765 43210">
+
+            <label for="role">Area of Interest</label>
+            <input name="role" id="role" type="text" placeholder="e.g., Workshop Facilitator, Digital Media, Outreach, Events">
+
+            <label for="availability">Availability (days/times)</label>
+            <input name="availability" id="availability" type="text" placeholder="e.g., Weekends, Evenings, Full-time">
+
+            <label for="message">Tell us why you want to volunteer</label>
+            <textarea name="message" id="message" placeholder="Share your motivation, skills and what you can contribute." required></textarea>
+
+            <button type="submit" class="btn btn-primary">Submit Volunteer Request</button>
+          </form>
+
+          <p class="caption-small" style="margin-top:8px;">
+            Or write to <strong>info@pmrindia.org</strong> with subject
+            <strong>"Mission 2030 – Collaboration / Services"</strong>.
+          </p>
+
+          <section class="volunteer-cta" style="margin-top: 20px; padding: 16px; border: 1px solid rgba(255,255,255,0.16); border-radius: 8px; background: rgba(0,0,0,0.35);">
+            <h4 style="margin: 0 0 10px; color: var(--yellow);">Join Us as a Volunteer</h4>
+            <p style="margin: 0 0 10px; color: #ddd; font-size: 14px; line-height: 1.5;">
+              HipHop NGO Federation is looking for passionate volunteers who want to help with workshops, outreach, event management, community support, and digital storytelling. If you are interested in volunteering, please complete the form below.
+            </p>
+            <a href="https://form.svhrt.com/69c139de2ac0ef04c577e09c" target="_blank" rel="noopener" class="btn btn-primary" style="width:auto; padding: 10px 18px;">
+              Fill Volunteer Form
+            </a>
+          </section>
+          
+          <div class="volunteer-whatsapp" style="margin-top: 18px; margin-bottom: 18px; text-align:center;">
+            <p style="color:#ccc; font-size:13px; margin-bottom:8px;">Join our volunteer WhatsApp channel for instant updates on events, training, and call-outs.</p>
+            <a href="https://whatsapp.com/channel/0029Va668ju0LKZI7IN3pV0Z" target="_blank" rel="noopener" class="btn btn-whatsapp" style="padding:10px 18px; font-size:13px;">
+              <i class="fab fa-whatsapp"></i> Join on WhatsApp
+            </a>
+          </div>
+          <div class="social-icons" style="margin-top: 15px; display: flex; gap: 15px; justify-content: center;">
+            <a href="https://www.youtube.com/@PeaceMusickRecords" target="_blank" title="YouTube" style="color: var(--muted); font-size: 20px; transition: color 0.2s ease;"><img src="yt.jpg" alt="YouTube" width="24" height="24" style="filter: grayscale(100%); transition: filter 0.2s ease;"></a>
+            <a href="https://www.instagram.com/pmrindia" target="_blank" title="Instagram" style="color: var(--muted); font-size: 20px; transition: color 0.2s ease;"><img src="insta.jpg" alt="Instagram" width="24" height="24" style="filter: grayscale(100%); transition: filter 0.2s ease;"></a>
+            <a href="https://www.facebook.com/pmrindia" target="_blank" title="Facebook" style="color: var(--muted); font-size: 20px; transition: color 0.2s ease;"><img src="facebook.png" alt="Facebook" width="24" height="24" style="filter: grayscale(100%); transition: filter 0.2s ease;"></a>
+            <a href="https://twitter.com/pmrindia" target="_blank" title="Twitter" style="color: var(--muted); font-size: 20px; transition: color 0.2s ease;"><i class="fab fa-twitter"></i></a>
+            <a href="https://open.spotify.com/artist/pmr" target="_blank" title="Spotify" style="color: var(--muted); font-size: 20px; transition: color 0.2s ease;"><i class="fab fa-spotify"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- QUICK LINKS -->
+    <section class="sec fade-in" id="linking">
+      <div class="inner">
+        <div class="sec-title">Quick Links</div>
+        <nav class="linking-nav" style="margin-top:10px;">
+          <a href="programs.html">OUR PROGRAMS</a>
+          <a href="bookus.html" target="_blank">BOOK US FOR</a>
+          <a href="#kuchkar">KUCH KAR INDIA</a>
+          <a href="#pmrmusic">PMR MUSIC</a>
+          <a href="#join">CONTACT / SUPPORT</a>
+        </nav>
+      </div>
+    </section>
+
+  <!-- IMPROVED FOOTER -->
+  <footer role="contentinfo" aria-label="Site footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <!-- Column 1: About & Social -->
+        <div class="footer-col footer-about">
+          <div class="footer-logo">
+            <div class="footer-logo-img">
+              <img src="logo.png" alt="PMR India - Peace Musick Records footer logo" width="87" height="64" loading="lazy" decoding="async" />
+            </div>
+            <div class="footer-logo-text">
+              <div class="footer-logo-title">PMR INDIA</div>
+              <div class="footer-logo-subtitle">PEACE MUSICK RECORDS</div>
+            </div>
+          </div>
+          <p class="footer-about-text">
+            World's first hip-hop NGO empowering youth through music, psychology, and community action against addiction and hopelessness.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.youtube.com/@HIPHOPNGO" target="_blank" title="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="https://www.instagram.com/jammuwalaflavour?igsh=MW1neWlmY3A0eHc4Yw==" target="_blank" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/pmrindia" target="_blank" title="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+           
+           
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#program"><i class="fas fa-chevron-right"></i> Our Programs</a></li>
+            <li><a href="bookus.html" target="_blank"><i class="fas fa-chevron-right"></i> Book Us For</a></li>
+            <li><a href="#kuchkar"><i class="fas fa-chevron-right"></i> Kuch Kar India</a></li>
+            <li><a href="#pmrmusic"><i class="fas fa-chevron-right"></i> PMR Music</a></li>
+            <li><a href="#join"><i class="fas fa-chevron-right"></i> Contact & Support</a></li>
+            <li><a href="#join"><i class="fas fa-chevron-right"></i> Donate Now</a></li>
+            <li><a href="#kuchkar"><i class="fas fa-chevron-right"></i> Join Campaign</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Info -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <div class="footer-contact-text">
+                <div class="footer-contact-title">Address</div>
+                <div class="footer-contact-info">
+                  HipHop NGO Federation<br>
+                  Jammu, Jammu & Kashmir<br>
+                  India - 180001
+                </div>
+              </div>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <div class="footer-contact-text">
+                <div class="footer-contact-title">Email</div>
+                <div class="footer-contact-info">
+                  <a href="mailto:info@pmrindia.org">hiphopngofederation@gmail.com</a><br>
+                  <a href="mailto:support@pmrindia.org">kuchkarindia@gmail.com</a>
+                </div>
+              </div>
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              <div class="footer-contact-text">
+                <div class="footer-contact-title">Phone</div>
+                <div class="footer-contact-info">
+                  <a href="tel:+919123456789">+91 77808 64603</a><br>
+                  <a href="tel:+919876543210">+91 9086560187</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2026 <strong>HipHop NGO Federation</strong>. All rights reserved.
+        </div>
+        
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Code of Conduct</a>
+          <a href="#">Transparency Report</a>
+        </div>
+        
+        <div class="footer-certifications">
+          <span class="footer-cert">12A & 80G Certified</span>
+          <span class="footer-cert">Section 8 Company</span>
+          <span class="footer-cert">Founded 2018</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="footer-back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </footer>
+
+
+  <!-- Core utilities and initialization -->
+  <script src="js/main.js" defer></script>
+
+  <!-- Navigation and menu handling -->
+  <script src="js/navbar.js" defer></script>
+
+  <!-- YouTube player integration -->
+  <script src="js/video-handler.js" defer></script>
+
+  <!-- User interactions (likes, shares, accordions) -->
+  <script src="js/ui-interactions.js" defer></script>
+
+  <!-- Form validation and submission -->
+  <script src="js/form-handler.js" defer></script>
+
+  <script>
+    // Simple slideshow for Kuch Kar India panel (cycles images every 4 seconds)
+    document.addEventListener('DOMContentLoaded', () => {
+      const slideshow = document.getElementById('kkSlideshow');
+      if (!slideshow) return;
+
+      const slides = Array.from(slideshow.querySelectorAll('img'));
+      let current = 0;
+
+      setInterval(() => {
+        slides[current].classList.remove('active');
+        current = (current + 1) % slides.length;
+        slides[current].classList.add('active');
+      }, 4000);
+    });
+  </script>
+
+</body>
+</html>
